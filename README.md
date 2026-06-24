@@ -2,6 +2,8 @@
 
 A Flappy-Bird-style game running on the XIAO ESP32-C6, written in Embedded Swift. You roll the board to fly the bird through gaps in scrolling obstacles. The whole thing — the SSD1315 OLED driver, the LSM6DS3 accelerometer reads, and the game itself — is a few hundred lines of Swift with no heap allocation.
 
+📺 **Featured in:** [Embedded Swift on the XIAO ESP32-C6 (YouTube)](https://youtu.be/_YwwTJ3TDpE) — built on the same foundation as [tilt-oled-swift](https://github.com/krass-code/tilt-oled-swift).
+
 ## What it is
 
 - 64×128 monochrome OLED renders a flappy-bird-style game.
@@ -13,10 +15,10 @@ A Flappy-Bird-style game running on the XIAO ESP32-C6, written in Embedded Swift
 
 ## Hardware
 
-- XIAO ESP32-C6 (Seeed Studio).
-- Grove Base for XIAO.
-- Grove OLED Display 0.96" (SSD1315) on I²C.
-- Grove 6-Axis Accelerometer & Gyroscope (LSM6DS3) on I²C.
+- [XIAO ESP32-C6](https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html) (Seeed Studio).
+- [Grove Base for XIAO](https://www.seeedstudio.com/Grove-Shield-for-Seeeduino-XIAO-p-4621.html).
+- [Grove OLED Display 0.96" (SSD1315)](https://www.seeedstudio.com/Grove-OLED-Display-0-96-SSD1315-p-4294.html) on I²C.
+- [Grove 6-Axis Accelerometer & Gyroscope (LSM6DS3)](https://www.seeedstudio.com/Grove-6-Axis-Accelerometer-Gyroscope.html) on I²C.
 - I²C pins: SDA = GPIO 22, SCL = GPIO 23.
 - OLED address: 0x3C. Accelerometer address: 0x6A.
 
